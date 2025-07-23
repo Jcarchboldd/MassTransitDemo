@@ -1,0 +1,12 @@
+@Producer_API_HostAddress = http://localhost:5004
+
+###
+
+POST {{Producer_API_HostAddress}}/send/
+Content-Type: application/json
+
+{
+    "Name": "Need For Speed 2",
+    "Genre": "Racing",
+    "Price": 33
+}
